@@ -1,0 +1,94 @@
+{
+    "plant_id": 4,
+    "nom_commun": "Romarin",
+    "nom_latin": "Salvia rosmarinus",
+    "seo_meta": {
+        "title_tag": "Romarin : Mémoire, Cheveux & Bienfaits Santé",
+        "title_length": 46,
+        "meta_description": "Guide complet sur le Romarin (Salvia rosmarinus) : bienfaits pour la mémoire, la chute des cheveux, la digestion et l'action antioxydante. Usages et précautions.",
+        "meta_description_length": 155
+    },
+    "heading_structure": {
+        "H1": "Romarin (Salvia rosmarinus) : Le Stimulant Naturel de la Mémoire",
+        "H2": [
+            "Description botanique du Romarin",
+            "Les bienfaits principaux du Romarin",
+            "Comment utiliser les feuilles de Romarin ?",
+            "Précautions et contre-indications du Romarin"
+        ],
+        "H3": [
+            "Fonction cognitive : mémoire, concentration et neuroprotection",
+            "Soin capillaire naturel : chute des cheveux et alopécie",
+            "Puissant antioxydant et anti-inflammatoire (acide rosmarinique)",
+            "Santé digestive : bile, nausées et ballonnements",
+            "Usage culinaire traditionnel et tisane",
+            "Huile essentielle de romarin : shampoing et massage",
+            "Précautions pour l'application de l'huile essentielle pure",
+            "Risques en cas de surdosage d'extrait de feuilles"
+        ]
+    },
+    "json_ld": {
+        "@context": "https://schema.org",
+        "@type": "MedicalWebPage",
+        "name": "Romarin : Mémoire, Cheveux & Bienfaits Santé",
+        "url": "https://example.com/plantes/romarin",
+        "description": "Guide complet sur le Romarin (Salvia rosmarinus), plante aromatique méditerranéenne aux propriétés neuroprotectrices, antioxydantes, stimulantes capillaires et digestives.",
+        "keywords": "romarin, Salvia rosmarinus, Rosmarinus officinalis, bienfaits romarin, romarin mémoire, huile essentielle romarin, romarin chute cheveux, plante médicinale",
+        "datePublished": "2026-02-25",
+        "dateModified": "2026-02-25",
+        "inLanguage": "fr-FR",
+        "about": {
+            "@type": "Drug",
+            "name": "Romarin",
+            "alternateName": [
+                "Salvia rosmarinus",
+                "Rosmarinus officinalis"
+            ],
+            "description": "Arbuste persistant de la famille des Lamiacées, riche en acide rosmarinique et en acide carnosique, reconnu pour ses propriétés neuroprotectrices, antioxydantes, stimulantes capillaires et digestives.",
+            "mechanismOfAction": "L'acide carnosique et l'acide rosmarinique inhibent les radicaux libres et les enzymes pro-inflammatoires. Le 1,8-cinéole améliore la cognition par inhibition de l'acétylcholinestérase.",
+            "drugClass": "Plante médicinale - Neuroprotecteur et stimulant capillaire",
+            "administrationRoute": "Voie orale (infusion, usage culinaire), application capillaire (huile essentielle diluée), massage (huile de support)",
+            "warning": "Huile essentielle à diluer impérativement avant usage cutané. Doses massives peuvent provoquer nausées et spasmes musculaires.",
+            "relevantSpecialty": {
+                "@type": "MedicalSpecialty",
+                "name": "Phytothérapie"
+            }
+        },
+        "mainContentOfPage": {
+            "@type": "WebPageElement",
+            "cssSelector": "main",
+            "description": "Description botanique, bienfaits, modes d'utilisation et précautions liés au Romarin."
+        },
+        "audience": {
+            "@type": "MedicalAudience",
+            "audienceType": "Patients et professionnels de santé",
+            "healthCondition": [
+                {
+                    "@type": "MedicalCondition",
+                    "name": "Alopécie"
+                },
+                {
+                    "@type": "MedicalCondition",
+                    "name": "Troubles de la mémoire"
+                },
+                {
+                    "@type": "MedicalCondition",
+                    "name": "Fatigue hépatique"
+                },
+                {
+                    "@type": "MedicalCondition",
+                    "name": "Inflammations chroniques"
+                },
+                {
+                    "@type": "MedicalCondition",
+                    "name": "Troubles digestifs"
+                }
+            ]
+        },
+        "publisher": {
+            "@type": "Organization",
+            "name": "Guide des Plantes Médicinales",
+            "url": "https://example.com"
+        }
+    }
+}

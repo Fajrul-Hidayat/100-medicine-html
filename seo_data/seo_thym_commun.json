@@ -1,0 +1,91 @@
+{
+    "plant_id": 3,
+    "nom_commun": "Thym commun",
+    "nom_latin": "Thymus vulgaris",
+    "seo_meta": {
+        "title_tag": "Thym commun : Antiseptique Naturel & Bienfaits",
+        "title_length": 47,
+        "meta_description": "Découvrez le Thym commun (Thymus vulgaris) : expectorant naturel, antiseptique puissant, bienfaits respiratoires et digestifs. Usages et précautions détaillés.",
+        "meta_description_length": 155
+    },
+    "heading_structure": {
+        "H1": "Thym commun (Thymus vulgaris) : L'Antiseptique de la Nature",
+        "H2": [
+            "Description botanique du Thym commun",
+            "Les bienfaits principaux du Thym commun",
+            "Comment utiliser les feuilles et sommités fleuries du Thym ?",
+            "Précautions, contre-indications et interactions médicamenteuses"
+        ],
+        "H3": [
+            "Affections respiratoires : expectorant et anti-bronchite",
+            "Propriétés antimicrobiennes et antiseptiques (thymol)",
+            "Action anti-inflammatoire et soins dermatologiques",
+            "Soutien cardiovasculaire et immunitaire",
+            "Tisane de thym : préparation et posologie",
+            "Usage culinaire et application topique",
+            "Risques gastro-intestinaux et hémostase",
+            "Interactions hormonales et allergènes croisés"
+        ]
+    },
+    "json_ld": {
+        "@context": "https://schema.org",
+        "@type": "MedicalWebPage",
+        "name": "Thym commun : Antiseptique Naturel & Bienfaits",
+        "url": "https://example.com/plantes/thym-commun",
+        "description": "Guide encyclopédique sur le Thym commun (Thymus vulgaris), sous-arbrisseau aromatique aux puissantes propriétés antiseptiques, expectorantes et anti-inflammatoires.",
+        "keywords": "thym commun, Thymus vulgaris, thymol, bienfaits thym, thym bronchite, antiseptique naturel, expectorant, plante médicinale",
+        "datePublished": "2026-02-25",
+        "dateModified": "2026-02-25",
+        "inLanguage": "fr-FR",
+        "about": {
+            "@type": "Drug",
+            "name": "Thym commun",
+            "alternateName": "Thymus vulgaris",
+            "description": "Petit sous-arbrisseau de la famille des Lamiacées, riche en thymol, aux propriétés expectorantes, antiseptiques, anti-inflammatoires et immunostimulantes.",
+            "mechanismOfAction": "Le thymol et le carvacrol inhibent la croissance bactérienne et fongique, réduisent l'inflammation via l'inhibition des COX-2, et fluidifient les sécrétions bronchiques.",
+            "drugClass": "Plante médicinale - Antiseptique respiratoire et expectorant",
+            "administrationRoute": "Voie orale (infusion, usage culinaire), application cutanée topique, bain de bouche",
+            "warning": "Stopper 2 semaines avant une chirurgie (effet anticoagulant). Éviter en cas de sensibilité aux Lamiacées (lavande, origan, sauge). Consulter en cas de traitement hormonal.",
+            "relevantSpecialty": {
+                "@type": "MedicalSpecialty",
+                "name": "Phytothérapie"
+            }
+        },
+        "mainContentOfPage": {
+            "@type": "WebPageElement",
+            "cssSelector": "main",
+            "description": "Description botanique, bienfaits, modes d'utilisation et précautions liés au Thym commun."
+        },
+        "audience": {
+            "@type": "MedicalAudience",
+            "audienceType": "Patients et professionnels de santé",
+            "healthCondition": [
+                {
+                    "@type": "MedicalCondition",
+                    "name": "Bronchite"
+                },
+                {
+                    "@type": "MedicalCondition",
+                    "name": "Infections respiratoires"
+                },
+                {
+                    "@type": "MedicalCondition",
+                    "name": "Toux"
+                },
+                {
+                    "@type": "MedicalCondition",
+                    "name": "Acné inflammatoire"
+                },
+                {
+                    "@type": "MedicalCondition",
+                    "name": "Hypertension artérielle légère"
+                }
+            ]
+        },
+        "publisher": {
+            "@type": "Organization",
+            "name": "Guide des Plantes Médicinales",
+            "url": "https://example.com"
+        }
+    }
+}

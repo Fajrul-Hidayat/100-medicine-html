@@ -1,0 +1,91 @@
+{
+    "plant_id": 2,
+    "nom_commun": "Menthe poivrée",
+    "nom_latin": "Mentha x piperita",
+    "seo_meta": {
+        "title_tag": "Menthe poivrée : Vertus Digestives & Bienfaits",
+        "title_length": 47,
+        "meta_description": "Tout sur la Menthe poivrée (Mentha x piperita) : soulagement des troubles digestifs, nausées, toux et douleurs. Usages, posologie et précautions essentielles.",
+        "meta_description_length": 155
+    },
+    "heading_structure": {
+        "H1": "Menthe poivrée (Mentha x piperita) : Vertus & Guide d'Utilisation",
+        "H2": [
+            "Description botanique de la Menthe poivrée",
+            "Les bienfaits principaux de la Menthe poivrée",
+            "Comment utiliser les feuilles de Menthe poivrée ?",
+            "Précautions, contre-indications et interactions"
+        ],
+        "H3": [
+            "Santé digestive : SII, ballonnements et spasmes",
+            "Effet analgésique : migraines, crampes et courbatures",
+            "Soulagement respiratoire : décongestionnant et expectorant",
+            "Prévention des nausées et de la mauvaise haleine",
+            "Infusion et tisane : préparation et dosage",
+            "Huile essentielle : inhalation et application cutanée",
+            "Précautions pour le reflux gastro-œsophagien (RGO)",
+            "Contre-indications : femmes enceintes et enfants en bas âge"
+        ]
+    },
+    "json_ld": {
+        "@context": "https://schema.org",
+        "@type": "MedicalWebPage",
+        "name": "Menthe poivrée : Vertus Digestives & Bienfaits",
+        "url": "https://example.com/plantes/menthe-poivree",
+        "description": "Guide complet sur la Menthe poivrée (Mentha x piperita), plante médicinale aux propriétés digestives, analgésiques, respiratoires et antimicrobiennes.",
+        "keywords": "menthe poivrée, Mentha piperita, bienfaits menthe, menthe digestion, huile essentielle menthe, nausées menthe, plante médicinale",
+        "datePublished": "2026-02-25",
+        "dateModified": "2026-02-25",
+        "inLanguage": "fr-FR",
+        "about": {
+            "@type": "Drug",
+            "name": "Menthe poivrée",
+            "alternateName": "Mentha x piperita",
+            "description": "Hybride naturel de la famille des Lamiacées, riche en menthol, utilisé pour soulager les troubles digestifs, les nausées, la congestion respiratoire et les douleurs musculaires.",
+            "mechanismOfAction": "Le menthol active les récepteurs TRPM8 du froid, provoquant une sensation analgésique et antispasmodique sur les muscles lisses intestinaux et les voies respiratoires.",
+            "drugClass": "Plante médicinale - Antispasmodique digestif et décongestionnant",
+            "administrationRoute": "Voie orale (infusion, feuilles fraîches), inhalation (huile essentielle), application cutanée diluée",
+            "warning": "Éviter en cas de RGO. Ne pas appliquer l'huile pure sur la peau. Doses élevées déconseillées chez la femme enceinte.",
+            "relevantSpecialty": {
+                "@type": "MedicalSpecialty",
+                "name": "Phytothérapie"
+            }
+        },
+        "mainContentOfPage": {
+            "@type": "WebPageElement",
+            "cssSelector": "main",
+            "description": "Description botanique, bienfaits, modes d'utilisation et précautions liés à la Menthe poivrée."
+        },
+        "audience": {
+            "@type": "MedicalAudience",
+            "audienceType": "Patients et professionnels de santé",
+            "healthCondition": [
+                {
+                    "@type": "MedicalCondition",
+                    "name": "Syndrome de l'intestin irritable"
+                },
+                {
+                    "@type": "MedicalCondition",
+                    "name": "Nausées"
+                },
+                {
+                    "@type": "MedicalCondition",
+                    "name": "Migraines de tension"
+                },
+                {
+                    "@type": "MedicalCondition",
+                    "name": "Congestion nasale"
+                },
+                {
+                    "@type": "MedicalCondition",
+                    "name": "Mauvaise haleine"
+                }
+            ]
+        },
+        "publisher": {
+            "@type": "Organization",
+            "name": "Guide des Plantes Médicinales",
+            "url": "https://example.com"
+        }
+    }
+}

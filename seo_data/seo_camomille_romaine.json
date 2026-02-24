@@ -1,0 +1,91 @@
+{
+    "plant_id": 5,
+    "nom_commun": "Camomille romaine",
+    "nom_latin": "Chamaemelum nobile",
+    "seo_meta": {
+        "title_tag": "Camomille romaine : Sommeil, Digestion & Bienfaits",
+        "title_length": 51,
+        "meta_description": "Découvrez la Camomille romaine (Chamaemelum nobile) : sédatif naturel, anti-inflammatoire, soin digestif et cutané. Guide complet avec précautions et contre-indications.",
+        "meta_description_length": 162
+    },
+    "heading_structure": {
+        "H1": "Camomille romaine (Chamaemelum nobile) : Guide Complet",
+        "H2": [
+            "Description botanique de la Camomille romaine",
+            "Les bienfaits principaux de la Camomille romaine",
+            "Comment utiliser les fleurs de Camomille romaine ?",
+            "Précautions, allergies et contre-indications"
+        ],
+        "H3": [
+            "Gestion de l'insomnie et de l'anxiété (apigénine)",
+            "Santé digestive : crampes, coliques et reflux acides",
+            "Action anti-inflammatoire et soins dermatologiques",
+            "Soulagement des douleurs menstruelles (dysménorrhée)",
+            "Tisane de camomille : préparation et posologie recommandée",
+            "Gargarisme, inhalation et usage cosmétique",
+            "Risques allergiques : Astéracées et anaphylaxie",
+            "Contre-indications : anticoagulants, grossesse et sédatifs"
+        ]
+    },
+    "json_ld": {
+        "@context": "https://schema.org",
+        "@type": "MedicalWebPage",
+        "name": "Camomille romaine : Sommeil, Digestion & Bienfaits",
+        "url": "https://example.com/plantes/camomille-romaine",
+        "description": "Guide encyclopédique sur la Camomille romaine (Chamaemelum nobile), plante médicinale de la famille des Astéracées aux vertus sédatives, antispasmodiques, anti-inflammatoires et émollientes.",
+        "keywords": "camomille romaine, Chamaemelum nobile, bienfaits camomille, camomille sommeil, camomille digestion, tisane camomille, insomnie naturelle, plante médicinale",
+        "datePublished": "2026-02-25",
+        "dateModified": "2026-02-25",
+        "inLanguage": "fr-FR",
+        "about": {
+            "@type": "Drug",
+            "name": "Camomille romaine",
+            "alternateName": "Chamaemelum nobile",
+            "description": "Plante herbacée vivace rampante de la famille des Astéracées, riche en apigénine et en flavonoïdes, aux propriétés sédatives légères, antispasmodiques digestives, anti-inflammatoires et cicatrisantes.",
+            "mechanismOfAction": "L'apigénine se lie aux récepteurs benzodiazépiniques du GABA-A, produisant un effet anxiolytique et sédatif. Les bisaboloïdes et les matricines exercent l'action anti-inflammatoire.",
+            "drugClass": "Plante médicinale - Sédatif léger et antispasmodique digestif",
+            "administrationRoute": "Voie orale (infusion florale), application cutanée (compresses), gargarisme, inhalation humide",
+            "warning": "Risque d'allergie croisée avec les plantes de la famille Astéracées. Déconseillé pendant la grossesse et l'allaitement. Potentialise les anticoagulants (warfarine) et les sédatifs.",
+            "relevantSpecialty": {
+                "@type": "MedicalSpecialty",
+                "name": "Phytothérapie"
+            }
+        },
+        "mainContentOfPage": {
+            "@type": "WebPageElement",
+            "cssSelector": "main",
+            "description": "Description botanique, bienfaits, modes d'utilisation et précautions liés à la Camomille romaine."
+        },
+        "audience": {
+            "@type": "MedicalAudience",
+            "audienceType": "Patients et professionnels de santé",
+            "healthCondition": [
+                {
+                    "@type": "MedicalCondition",
+                    "name": "Insomnie"
+                },
+                {
+                    "@type": "MedicalCondition",
+                    "name": "Anxiété"
+                },
+                {
+                    "@type": "MedicalCondition",
+                    "name": "Coliques et crampes digestives"
+                },
+                {
+                    "@type": "MedicalCondition",
+                    "name": "Dysménorrhée"
+                },
+                {
+                    "@type": "MedicalCondition",
+                    "name": "Eczéma et acné inflammatoire"
+                }
+            ]
+        },
+        "publisher": {
+            "@type": "Organization",
+            "name": "Guide des Plantes Médicinales",
+            "url": "https://example.com"
+        }
+    }
+}
